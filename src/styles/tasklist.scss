@@ -159,3 +159,25 @@ section.task-list {
     } 
   }
 }
+
+section.task-list {
+  width: calc(100% - 2rem);
+  padding: clamp(1rem, 5vw, 3.5rem);
+  header { flex-wrap: wrap; gap: 1rem; }
+  header .input-group { width: min(100%, 24rem); }
+  header .input-group input { min-width: 0; font-size: 1rem; }
+  header .input-group button { background: #227120; }
+  button:disabled { opacity: .55; cursor: default; }
+  .progress { margin: 1.5rem 0 1rem; color: var(--text-title); }
+  progress { width: 100%; height: .85rem; accent-color: var(--blue); }
+  .task-filters { display: flex; gap: .5rem; flex-wrap: wrap; }
+  .task-filters button { color: var(--blue); background: #edf0ff; padding: .65rem .9rem; border: 0; border-radius: 6px; font: inherit; }
+  .task-filters button[aria-pressed=true] { background: var(--blue); color: white; }
+  main { margin-top: 1.5rem; }
+  main ul li div { min-width: 0; }
+  main ul li div p { overflow-wrap: anywhere; }
+  main ul li div .checkbox-container { cursor: pointer; padding: 12px; margin: 0; }
+  main ul li div .checkbox-container .checkmark { top: 4px; left: 4px; }
+  main ul li button { min-width: 44px; min-height: 44px; }
+  button:focus-visible, input:focus-visible, label:focus-within { outline: 3px solid #2b55dc; outline-offset: 3px; }
+}
